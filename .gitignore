@@ -1,0 +1,14 @@
+# Pliki środowiska IntelliJ IDEA
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Skompilowane pliki (pliki wyjściowe)
+out/
+target/
+*.class
+
+# Logi i pliki tymczasowe
+*.log
+.DS_Store
